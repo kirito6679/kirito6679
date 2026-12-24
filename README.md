@@ -1,6 +1,6 @@
 # GenaoSecurity
 
-**Melquisedec Genao Durán · Ciberseguridad defensiva · República Dominicana**
+**Melquisedec Genao Duran · Ciberseguridad defensiva · República Dominicana**
 
 Estudio Ingeniería en Ciberseguridad en la Universidad Central del Este (UCE). Tengo formación técnica en desarrollo de aplicaciones y experiencia en el manejo de información confidencial en el sector hospitalario.
 
