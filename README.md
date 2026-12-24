@@ -6,6 +6,8 @@ Estudio Ingeniería en Ciberseguridad en la Universidad Central del Este (UCE). 
 
 Busco mi primera oportunidad en ciberdefensa. Me interesa investigar alertas, explicar su impacto y comprobar si las medidas correctivas funcionan.
 
+[Web de GenaoSecurity](https://kirito6679.github.io/Cybersecurity-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/melquisedec-g-a14a44387/)
+
 **[Ver mi portafolio de ciberseguridad](https://github.com/kirito6679/Cybersecurity-Portfolio)** · Tres casos académicos con informes en PDF sobre gestión de riesgos, redes y autorización.
 
 ## Qué practico en el laboratorio
